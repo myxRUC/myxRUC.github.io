@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en" id="top">
 <head>
@@ -9,8 +10,10 @@
   <script src="./theme.js"></script>
   <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
+
   <header class="header">
     <nav class="navbar" aria-label="Main navigation">
       <a class="navbar-brand" href="#top">Yongxiang Ma</a>
@@ -22,12 +25,14 @@
         <a href="#interests">Interests</a>
       </div>
       <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-        <span class="moon" aria-hidden="true">☾</span><span class="sun" aria-hidden="true">☀</span>
+        <span class="moon" aria-hidden="true">☾</span>
+        <span class="sun" aria-hidden="true">☀</span>
       </button>
     </nav>
   </header>
 
   <main class="container" id="main-content" tabindex="-1">
+
     <section class="profile" aria-labelledby="name">
       <img class="profile-image" src="./portrait.jpg" width="1200" height="1522" alt="Portrait of Yongxiang Ma">
       <div>
@@ -39,7 +44,7 @@
 
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
-      <p>I’m Yongxiang Ma, a third-year undergraduate at the Gaoling School of Artificial Intelligence, Renmin University of China. I’m originally from Harbin, Heilongjiang, and I enjoy competitive programming. I’ve earned awards in several major programming contests.</p>
+      <p>I’m Yongxiang Ma (马咏翔), a third-year undergraduate at the Gaoling School of Artificial Intelligence, Renmin University of China. I’m originally from Harbin, Heilongjiang, and I enjoy competitive programming. I’ve earned awards in several major programming contests.</p>
       <p>I’m currently an intern in Professor Xin Zhao’s AI Box Lab at Renmin University of China, where I’ve contributed to the post-training of YuLan-Hybrid. My research interests lie in large language model training and LLM-based agents.</p>
       <p>Email: <a href="mailto:2024202851@ruc.edu.cn">2024202851@ruc.edu.cn</a></p>
     </section>
@@ -55,27 +60,35 @@
 
     <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
+
       <article class="experience-card" aria-labelledby="aibox-title">
         <div class="experience-aside">
           <div class="experience-logo">
             <img src="./ruc-emblem.png" alt="Renmin University of China emblem" width="104" height="104" loading="lazy" decoding="async">
           </div>
-          <div class="experience-date"><time datetime="2026-03">Mar 2026</time> - Present</div>
+          <div class="experience-date">
+            <time datetime="2026-03">Mar 2026</time> - Present
+          </div>
         </div>
+
         <div class="experience-content">
           <div class="experience-header">
             <h3 id="aibox-title">Research Intern, <a href="https://aibox.ruc.edu.cn/">AI Box Lab</a>, Renmin University of China</h3>
           </div>
-          <div class="experience-details"><p><strong>Advisor:</strong> Wayne Xin Zhao</p></div>
+          <div class="experience-details">
+            <p><strong>Advisor:</strong> Wayne Xin Zhao</p>
+          </div>
         </div>
       </article>
     </section>
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
+
       <article class="project-card" aria-labelledby="yulan-hybrid-title">
         <h3 id="yulan-hybrid-title">YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention</h3>
         <p><strong>YuLan-Hybrid</strong> is a 34B-parameter mixture-of-experts language model that activates 2B parameters per token. It combines linear and sparse attention to handle contexts of up to 512K tokens efficiently. To develop the model under limited compute, the team progressively converted the 2.42B-parameter YuLan-Mini through linear attention conversion, MoE upcycling, and sparse attention conversion, using about one trillion training tokens. Across the reported benchmarks, the base and instruction-tuned models achieved results comparable to Qwen3-4B and Qwen3-30B-A3B.</p>
+
         <figure class="project-figure">
           <img src="./fig_hero_v1.png" width="1600" height="615" alt="Overview of the YuLan-Hybrid project" loading="lazy" decoding="async">
         </figure>
@@ -84,8 +97,34 @@
 
     <section id="interests" aria-labelledby="interests-title">
       <h2 id="interests-title">Interests</h2>
-      <p class="muted">Details coming soon.</p>
+
+      <p>Outside of my studies, I enjoy watching snooker and the NBA. My favorite NBA team is the Golden State Warriors, and my favorite snooker players are Ronnie O’Sullivan and Judd Trump. I also enjoy listening to music, especially folk, and Zhao Lei is my favorite singer.</p>
+
+      <div class="interest-gallery">
+
+        <figure class="interest-card">
+          <div class="interest-image">
+            <img src="./snooker-final.jpg" alt="Illustration of a snooker table and colored balls" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span>Snooker</span>
+            <span>O’Sullivan · Trump</span>
+          </figcaption>
+        </figure>
+
+        <figure class="interest-card">
+          <div class="interest-image warriors-image">
+            <img src="./warriors-logo.svg" alt="Golden State Warriors logo" loading="lazy" decoding="async">
+          </div>
+          <figcaption>
+            <span>NBA</span>
+            <span>Golden State Warriors</span>
+          </figcaption>
+        </figure>
+
+      </div>
     </section>
+
   </main>
 
   <footer class="footer">Yongxiang Ma</footer>
