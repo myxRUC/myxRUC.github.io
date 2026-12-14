@@ -53,10 +53,34 @@ p { margin: 0; font-size: .96rem; line-height: 1.68; }
 .profile-role { margin-bottom: .6rem; color: var(--muted); font-size: 1rem; font-weight: 500; }
 .profile a { font-weight: 500; }
 .muted { color: var(--muted); }
+#experience { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .9rem; }
+#experience h2 { grid-column: 1 / -1; }
+.experience-card { display: flex; align-items: flex-start; padding: .95rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; transition: box-shadow .3s ease; }
+[data-theme="dark"] .experience-card { background: #161a1f; }
+.experience-card:hover { box-shadow: 0 6px 18px rgba(0, 0, 0, .06); }
+.experience-aside { flex: 0 0 84px; margin-right: .9rem; }
+.experience-logo { width: 52px; height: 52px; margin: 0 auto .45rem; }
+.experience-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 4px; }
+.experience-date { text-align: center; color: #626974; font-size: .75rem; line-height: 1.25; }
+[data-theme="dark"] .experience-date { color: #9ca7b5; }
+.experience-content { flex-grow: 1; min-width: 0; }
+.experience-header { margin-bottom: .35rem; }
+.experience-header h3 { margin: 0 0 .5rem; font-size: .96rem; font-weight: 600; line-height: 1.35; }
+.experience-details { margin-top: .35rem; color: var(--muted); }
+.experience-details p { margin: .25rem 0; font-size: .88rem; line-height: 1.5; }
+.project-card { padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--background); }
+[data-theme="dark"] .project-card { background: #161a1f; }
+.project-card h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 650; line-height: 1.45; }
+.project-figure { margin: .85rem 0 0; }
+.project-figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .news-list { margin: 0; padding: .25rem 1rem; list-style: none; border: 1px solid var(--border); border-radius: 8px; }
 .news-list li { display: grid; grid-template-columns: 5.1rem minmax(0, 1fr); gap: .8rem; align-items: baseline; padding: .62rem 0; color: var(--muted); font-size: .94rem; }
 .news-list time { color: var(--link); font-size: .88rem; font-weight: 700; }
 .footer { margin-top: 2rem; padding: 2rem 1rem; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: .9em; }
+
+@media (max-width: 900px) {
+  #experience { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 820px) {
   :root { --anchor-offset: 118px; }
@@ -69,6 +93,10 @@ p { margin: 0; font-size: .96rem; line-height: 1.68; }
   .profile-image { width: 96px; height: 96px; }
 }
 
+@media (max-width: 600px) {
+  .experience-logo { width: 50px; height: 50px; }
+}
+
 @media (max-width: 560px) {
   .container > .profile { flex-direction: column; }
   .profile-image { width: 112px; height: 112px; }
@@ -76,4 +104,5 @@ p { margin: 0; font-size: .96rem; line-height: 1.68; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .experience-card { transition: none; }
 }

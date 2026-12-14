@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Yongxiang Ma’s personal website: news, experience, research, and projects.">
+  <meta name="description" content="Yongxiang Ma’s personal website: news, experience, and projects.">
   <title>Yongxiang Ma</title>
   <link rel="icon" href="./monogram.svg" type="image/svg+xml">
   <script src="./theme.js"></script>
@@ -18,7 +18,6 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#experience">Experience</a>
-        <a href="#research">Research</a>
         <a href="#projects">Projects</a>
         <a href="#interests">Interests</a>
       </div>
@@ -56,17 +55,31 @@
 
     <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
-      <p class="muted">Details coming soon.</p>
-    </section>
-
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research</h2>
-      <p class="muted">Details coming soon.</p>
+      <article class="experience-card" aria-labelledby="aibox-title">
+        <div class="experience-aside">
+          <div class="experience-logo">
+            <img src="./ruc-emblem.png" alt="Renmin University of China emblem" width="104" height="104" loading="lazy" decoding="async">
+          </div>
+          <div class="experience-date"><time datetime="2026-03">Mar 2026</time> - Present</div>
+        </div>
+        <div class="experience-content">
+          <div class="experience-header">
+            <h3 id="aibox-title">Research Intern, <a href="https://aibox.ruc.edu.cn/">AI Box Lab</a>, Renmin University of China</h3>
+          </div>
+          <div class="experience-details"><p><strong>Advisor:</strong> Wayne Xin Zhao</p></div>
+        </div>
+      </article>
     </section>
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
-      <p>See my public repositories on <a href="https://github.com/myxRUC?tab=repositories">GitHub</a>.</p>
+      <article class="project-card" aria-labelledby="yulan-hybrid-title">
+        <h3 id="yulan-hybrid-title">YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention</h3>
+        <p><strong>YuLan-Hybrid</strong> is a 34B-parameter mixture-of-experts language model that activates 2B parameters per token. It combines linear and sparse attention to handle contexts of up to 512K tokens efficiently. To develop the model under limited compute, the team progressively converted the 2.42B-parameter YuLan-Mini through linear attention conversion, MoE upcycling, and sparse attention conversion, using about one trillion training tokens. Across the reported benchmarks, the base and instruction-tuned models achieved results comparable to Qwen3-4B and Qwen3-30B-A3B.</p>
+        <figure class="project-figure">
+          <img src="./fig_hero_v1.png" width="1600" height="615" alt="Overview of the YuLan-Hybrid project" loading="lazy" decoding="async">
+        </figure>
+      </article>
     </section>
 
     <section id="interests" aria-labelledby="interests-title">
